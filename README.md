@@ -36,12 +36,10 @@
 
 ### 🐊 PokeCroc
 
-| | |
-|---|---|
-| **Servidor e cliente** | TFS 1.2x em C++ e OTClientV8 (C++ e Lua), mantidos juntos porque cada feature mexe no protocolo e no módulo Lua ao mesmo tempo |
-| **Croc Studio** | Editor que junta Object Builder, Item Editor e RME num programa só em Go, com MCP pra trabalhar junto com IA |
-| **Site** | API em Go (sqlc e OpenAPI) com front em Nuxt |
-| **Infra** | Docker nas VPS, deploy pelo jacundash, alertas e bot do Discord |
+- **Servidor e cliente:** TFS 1.2x em C++ e OTClientV8 (C++ e Lua), mantidos juntos porque cada feature mexe no protocolo e no módulo Lua ao mesmo tempo
+- **Croc Studio:** editor que junta Object Builder, Item Editor e RME num programa só em Go, com MCP pra trabalhar junto com IA
+- **Site:** API em Go (sqlc e OpenAPI) com front em Nuxt
+- **Infra:** Docker nas VPS, deploy pelo jacundash, alertas e bot do Discord
 
 <details>
 <summary><b>🧪 Outros projetos</b></summary>
@@ -59,12 +57,14 @@
 ### 📊 Números
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=JacundaEntorpe&show_icons=true&hide_border=true&theme=github_dark&locale=pt-br&count_private=true" alt="Estatísticas" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JacundaEntorpe&layout=compact&hide_border=true&theme=github_dark&locale=pt-br" alt="Linguagens mais usadas" />
+  <img src="https://streak-stats.demolab.com?user=JacundaEntorpe&theme=github-dark-blue&hide_border=true&locale=pt_BR" alt="Sequência de contribuições" />
 </p>
 
-<div align="center">
+### 📫 Como me encontrar
 
-<sub>Feito no terminal, rodando no Linux 🐧</sub>
+- [LinkedIn](https://www.linkedin.com/in/alan-dias-9b09b53b8/)
+- E-mail: [alandiaswisn@gmail.com](mailto:alandiaswisn@gmail.com)
+
+<div align="center">
 
 </div>
